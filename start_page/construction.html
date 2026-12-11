@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>sirius | under construction</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+    <style>
+      .dialog.wide {
+        max-width: 560px;
+        text-align: left;
+      }
+
+      .dialog.wide h1 {
+        text-align: center;
+      }
+
+      .sub {
+        color: #c9ff00;
+        font-size: 24px;
+        margin: 0 0 18px 0;
+        text-align: center;
+      }
+
+      .dialog p,
+      .dialog li {
+        color: #fff;
+        font-size: 22px;
+        line-height: 1.25;
+      }
+
+      .dialog h2 {
+        color: #c9ff00;
+        font-size: 26px;
+        margin: 22px 0 6px 0;
+      }
+
+      .dialog ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .dialog li::before {
+        content: "* ";
+        color: #c9ff00;
+      }
+
+      .links {
+        text-align: center;
+        margin-top: 24px;
+      }
+
+      .links a {
+        font-size: 26px;
+        color: #fff;
+        text-decoration: none;
+        margin: 0 14px;
+        position: relative;
+        cursor: var(--pointer, pointer);
+        display: inline-block;
+      }
+
+      .links a::before {
+        content: "▶";
+        font-size: 16px;
+        color: #c9ff00;
+        position: absolute;
+        right: 100%;
+        top: 50%;
+        transform: translateY(-50%);
+        margin-right: 6px;
+        visibility: hidden;
+      }
+
+      .links a:hover::before {
+        visibility: visible;
+        animation: blink 1s steps(1) infinite;
+      }
+
+      .back {
+        display: block;
+        text-align: center;
+        margin-top: 18px;
+        font-size: 20px;
+        color: #a9a9ff;
+        text-decoration: none;
+        cursor: var(--pointer, pointer);
+      }
+
+      .hl {
+        color: #c9ff00;
+      }
+
+      .construction {
+        animation: blink 1.2s steps(1) infinite;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="dialog wide">
+      <h1>this realm is still <span class="hl">under construction</span><span class="construction">_</span></h1>
+      <p class="sub">the stars are still being placed. come back soon!</p>
+
+      <p>hi, i'm anjana (aka sirius). i'm a third-year computer science student at ubc okanagan, building my way into cybersecurity. while the rest of this site gets built, here's where things are at:</p>
+
+      <h2>what i'm up to right now</h2>
+      <ul>
+        <li>studying for comptia security+ (feb 2027), network+ and ejpt (march 2027)</li>
+        <li>helping develop cosc 270, a new privacy and security course at ubco</li>
+        <li>building a cybersecurity workshop for community researchers at icer</li>
+        <li>coding the dispatchers, a team food delivery app in fastapi</li>
+        <li>long-term goal: bringing security into the space industry</li>
+      </ul>
+
+      <div class="links">
+        <a href="resume.pdf" target="_blank" rel="noopener">resume</a>
+        <a href="https://www.linkedin.com/in/anjana-ratnala-007616361" target="_blank" rel="noopener">linkedin</a>
+        <a href="https://github.com/aratnala7" target="_blank" rel="noopener">github</a>
+        <a href="mailto:anjanaubc@gmail.com">email</a>
+      </div>
+
+      <a class="back" href="index.html">&lt; back to the start</a>
+    </div>
+
+    <script src="cursor.js"></script>
+  </body>
+</html>
